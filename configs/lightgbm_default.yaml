@@ -1,0 +1,27 @@
+# Default LightGBM training configuration used in Yu et al. 2022.
+#
+# These are the parameter settings reported in Table 2 of the paper.
+# Training notebook: notebooks/05_boosted_trees.ipynb.
+
+params:
+  objective: regression
+  metric: l2
+  num_leaves: 63
+  max_depth: 12
+  learning_rate: 0.05
+  feature_fraction: 0.9
+  bagging_fraction: 0.8
+  bagging_freq: 5
+  verbosity: -1
+
+training:
+  num_boost_round: 200
+  early_stopping_rounds: 20
+
+bands:
+  - name: total
+    target: sss
+  - name: mesoscale
+    target: sss_30100      # 30–100 km wavelength band
+  - name: large_scale
+    target: sss_100        # >100 km wavelength band

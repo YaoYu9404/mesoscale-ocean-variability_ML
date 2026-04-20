@@ -1,0 +1,33 @@
+cff-version: 1.2.0
+message: "If you use this code, please cite the paper below."
+title: "mesoscale-ocean-variability: code for Yu et al. (2022)"
+type: software
+authors:
+  - family-names: Yu
+    given-names: Yao
+    orcid: "https://orcid.org/0000-0002-3410-5008"
+  - family-names: Gille
+    given-names: Sarah T.
+  - family-names: Sandwell
+    given-names: David T.
+  - family-names: McAuley
+    given-names: Julian
+repository-code: "https://github.com/yaoyu9404/mesoscale-ocean-variability"
+license: MIT
+preferred-citation:
+  type: article
+  title: "Global Mesoscale Ocean Variability from Multiyear Altimetry: An Analysis of the Influencing Factors"
+  authors:
+    - family-names: Yu
+      given-names: Yao
+    - family-names: Gille
+      given-names: Sarah T.
+    - family-names: Sandwell
+      given-names: David T.
+    - family-names: McAuley
+      given-names: Julian
+  journal: "Artificial Intelligence for the Earth Systems"
+  volume: 1
+  issue: 3
+  year: 2022
+  doi: "10.1175/AIES-D-21-0008.1"

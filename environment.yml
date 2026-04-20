@@ -1,0 +1,21 @@
+name: mesoscale-ocean-variability
+channels:
+  - conda-forge
+dependencies:
+  - python>=3.9,<3.12
+  - lightgbm>=3.3
+  - scikit-learn>=1.1
+  - numpy>=1.23
+  - scipy>=1.9
+  - pandas>=1.5
+  - xarray>=2022.12
+  - netcdf4>=1.6
+  - dask>=2022.12
+  - gsw>=3.4
+  - matplotlib>=3.6
+  - pygmt>=0.8
+  - gmt>=6.4
+  - scikit-image>=0.19
+  - jupyterlab>=4.0
+  - ipykernel>=6.20
+  - pip
